@@ -20,12 +20,11 @@ export default function Navbar() {
   return (
     <header className="w-full border-b border-gray-200 bg-white">
       <div className="mx-auto flex  items-center justify-between px-4 py-4">
-        {/* Logo */}
+
         <div className="flex items-center gap-3">
           <Image src={logo} alt="Startup Base" width={150} height={40} />
         </div>
 
-        {/* Navigation */}
         <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((item) => (
             <Link
@@ -38,9 +37,9 @@ export default function Navbar() {
           ))}
         </nav>
 
-        {/* Right actions */}
+
         <div className="flex items-center gap-4">
-          {/* Language dropdown */}
+
           <DropdownMenu.Root>
             <DropdownMenu.Trigger asChild>
               <button className="flex items-center gap-1 text-sm font-medium text-gray-600 hover:text-gray-900">
@@ -52,7 +51,7 @@ export default function Navbar() {
             <DropdownMenu.Portal>
               <DropdownMenu.Content
                 sideOffset={8}
-                className="min-w-[120px] rounded-md border border-gray-200 bg-white p-1 shadow-lg z-50"
+                className="min-w-35 rounded-md border border-gray-200 bg-white p-1 shadow-lg z-50"
               >
                 {["EN", "RU", "UZ"].map((lang) => (
                   <DropdownMenu.Item
@@ -67,7 +66,7 @@ export default function Navbar() {
             </DropdownMenu.Portal>
           </DropdownMenu.Root>
 
-          {/* Login button */}
+
           <Link
             href="#"
             className="flex items-center gap-2 rounded-full border border-gray-300 px-5 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 transition"
